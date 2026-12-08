@@ -314,18 +314,12 @@
   },
   "fcs_keys_rc": {
     "fcs_keys": {
-      "beta": {
-        "updated_at": "0001-01-01T00:00:00Z"
-      },
       "rc": {
-        "fingerprint": "24B115_26B118_24N118",
-        "ios_build": "24B115",
-        "macos_build": "26B118",
-        "updated_at": "2026-10-19T22:50:01Z",
-        "visionos_build": "24N118"
-      },
-      "release": {
-        "updated_at": "0001-01-01T00:00:00Z"
+        "fingerprint": "24C65_26C60_24N310",
+        "ios_build": "24C65",
+        "macos_build": "26C60",
+        "updated_at": "2026-12-08T06:25:40Z",
+        "visionos_build": "24N310"
       }
     }
   },
