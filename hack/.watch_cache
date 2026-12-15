@@ -326,11 +326,11 @@
   "fcs_keys_stable": {
     "fcs_keys": {
       "release": {
-        "fingerprint": "24B156_26B131_24N124",
-        "ios_build": "24B156",
-        "macos_build": "26B131",
-        "updated_at": "2026-11-10T01:58:29Z",
-        "visionos_build": "24N124"
+        "fingerprint": "24C69_26C62_24N311",
+        "ios_build": "24C69",
+        "macos_build": "26C62",
+        "updated_at": "2026-12-15T14:39:02Z",
+        "visionos_build": "24N311"
       }
     }
   }
