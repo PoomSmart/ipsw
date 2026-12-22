@@ -304,11 +304,11 @@
   "fcs_keys_beta": {
     "fcs_keys": {
       "beta": {
-        "fingerprint": "24D5036h_26D5036g_24N5531g",
-        "ios_build": "24D5036h",
-        "macos_build": "26D5036g",
-        "updated_at": "2026-12-16T08:56:22Z",
-        "visionos_build": "24N5531g"
+        "fingerprint": "24D5036l_26D5036l_24N5531k",
+        "ios_build": "24D5036l",
+        "macos_build": "26D5036l",
+        "updated_at": "2026-12-22T23:46:26Z",
+        "visionos_build": "24N5531k"
       }
     }
   },
